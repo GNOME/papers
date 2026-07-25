@@ -5590,6 +5590,8 @@ pps_view_dispose (GObject *object)
 		g_clear_object (&priv->widget_factories[i]);
 	}
 
+	g_clear_object (&priv->annots_context);
+	g_clear_object (&priv->search_context);
 	g_clear_object (&priv->pixbuf_cache);
 	g_clear_object (&priv->page_cache);
 	g_clear_object (&priv->scroll_animation_vertical);
