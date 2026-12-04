@@ -525,8 +525,13 @@ pub fn spawn(file: Option<&gio::File>, dest: Option<&LinkDest>, mode: Option<Win
         _ => (),
     }
 
-    let app =
-        gio::AppInfo::create_from_commandline(&cmd, None, gio::AppInfoCreateFlags::SUPPORTS_URIS);
+    // The command line is expanded like a desktop entry Exec key, which
+    // replaces field codes like %f even inside quotes, so escape "%".
+    let app = gio::AppInfo::create_from_commandline(
+        cmd.replace('%', "%%"),
+        None,
+        gio::AppInfoCreateFlags::SUPPORTS_URIS,
+    );
 
     let result = app.and_then(|app| {
         let ctx = gdk::Display::default().map(|display| display.app_launch_context());
