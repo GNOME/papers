@@ -481,19 +481,16 @@ comics_document_get_page_size (PpsDocument *document,
 		if (g_strcmp0 (name, page_path) == 0) {
 			char buf[BLOCK_SIZE];
 			gssize read;
-			gint64 left;
 
-			left = pps_archive_get_entry_size (comics_document->archive);
 			read = pps_archive_read_data (comics_document->archive, buf,
-			                              MIN (BLOCK_SIZE, left), &error);
+			                              BLOCK_SIZE, &error);
 			while (read > 0 && !info.got_info) {
 				if (!gdk_pixbuf_loader_write (loader, (guchar *) buf, read, &error)) {
 					read = -1;
 					break;
 				}
-				left -= read;
 				read = pps_archive_read_data (comics_document->archive, buf,
-				                              MIN (BLOCK_SIZE, left), &error);
+				                              BLOCK_SIZE, &error);
 			}
 			if (read < 0) {
 				g_warning ("Fatal error reading '%s' in archive: %s", name, error->message);
@@ -568,23 +565,21 @@ comics_document_render_pixbuf (PpsDocument *document,
 
 		name = pps_archive_get_entry_pathname (comics_document->archive);
 		if (g_strcmp0 (name, page_path) == 0) {
-			size_t size = pps_archive_get_entry_size (comics_document->archive);
-			char *buf;
-			ssize_t read;
+			char buf[BLOCK_SIZE];
+			gssize read;
 
-			buf = g_malloc (size);
-			read = pps_archive_read_data (comics_document->archive, buf, size, &error);
-			if (read <= 0) {
-				if (read < 0) {
-					g_warning ("Fatal error reading '%s' in archive: %s", name, error->message);
-					g_error_free (error);
-				} else {
-					g_warning ("Read an empty file from the archive");
+			/* Read what the entry holds, not the size it declares */
+			while ((read = pps_archive_read_data (comics_document->archive, buf,
+			                                      BLOCK_SIZE, &error)) > 0) {
+				if (!gdk_pixbuf_loader_write (loader, (guchar *) buf, read, &error)) {
+					read = -1;
+					break;
 				}
-			} else {
-				gdk_pixbuf_loader_write (loader, (guchar *) buf, size, NULL);
 			}
-			g_free (buf);
+			if (read < 0) {
+				g_warning ("Fatal error reading '%s' in archive: %s", name, error->message);
+				g_error_free (error);
+			}
 			gdk_pixbuf_loader_close (loader, NULL);
 			break;
 		}
