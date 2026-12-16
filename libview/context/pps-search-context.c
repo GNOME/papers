@@ -419,7 +419,6 @@ pps_search_context_dispose (GObject *object)
 
 	pps_search_context_clear_job (context);
 	g_clear_pointer (&priv->per_page_store, g_hash_table_unref);
-	g_clear_object (&priv->result_model);
 	g_clear_object (&priv->selection_model);
 	g_clear_weak_pointer (&priv->model);
 
@@ -430,10 +429,11 @@ static void
 pps_search_context_init (PpsSearchContext *context)
 {
 	PpsSearchContextPrivate *priv = GET_PRIVATE (context);
+	GListStore *result_model = g_list_store_new (PPS_TYPE_SEARCH_RESULT);
 
 	priv->per_page_store = g_hash_table_new_full (g_direct_hash, g_direct_equal, NULL, (GDestroyNotify) g_ptr_array_unref);
-	priv->result_model = g_list_store_new (PPS_TYPE_SEARCH_RESULT);
-	priv->selection_model = gtk_single_selection_new (G_LIST_MODEL (priv->result_model));
+	priv->selection_model = gtk_single_selection_new (G_LIST_MODEL (result_model));
+	priv->result_model = result_model; // not owned
 	gtk_single_selection_set_autoselect (priv->selection_model, FALSE);
 }
 
