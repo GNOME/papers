@@ -418,7 +418,7 @@ pps_search_context_dispose (GObject *object)
 	PpsSearchContextPrivate *priv = GET_PRIVATE (context);
 
 	pps_search_context_clear_job (context);
-	g_clear_object (&priv->per_page_store);
+	g_clear_pointer (&priv->per_page_store, g_hash_table_unref);
 	g_clear_object (&priv->result_model);
 	g_clear_object (&priv->selection_model);
 	g_clear_weak_pointer (&priv->model);
