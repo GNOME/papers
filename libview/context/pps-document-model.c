@@ -85,6 +85,7 @@ pps_document_model_finalize (GObject *object)
 	PpsDocumentModel *model = PPS_DOCUMENT_MODEL (object);
 
 	g_clear_object (&model->document);
+	g_clear_object (&model->annotation_model);
 
 	G_OBJECT_CLASS (pps_document_model_parent_class)->finalize (object);
 }
@@ -138,7 +139,7 @@ pps_document_model_set_property (GObject *object,
 		pps_document_model_set_annotation_editing_state (model, g_value_get_flags (value));
 		break;
 	case PROP_ANNOTATION_MODEL:
-		model->annotation_model = g_object_ref (g_value_get_object (value));
+		g_set_object (&model->annotation_model, g_value_get_object (value));
 		break;
 	default:
 		G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
