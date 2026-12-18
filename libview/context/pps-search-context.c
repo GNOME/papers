@@ -421,6 +421,7 @@ pps_search_context_dispose (GObject *object)
 	g_clear_object (&priv->per_page_store);
 	g_clear_object (&priv->result_model);
 	g_clear_object (&priv->selection_model);
+	g_clear_weak_pointer (&priv->model);
 
 	G_OBJECT_CLASS (pps_search_context_parent_class)->dispose (object);
 }
@@ -447,7 +448,7 @@ pps_search_context_set_property (GObject *object,
 
 	switch (prop_id) {
 	case PROP_DOCUMENT_MODEL:
-		priv->model = g_value_get_object (value);
+		g_set_weak_pointer (&priv->model, g_value_get_object (value));
 		break;
 	case PROP_SEARCH_TERM:
 		pps_search_context_set_search_term (context, g_value_get_string (value));
@@ -485,9 +486,6 @@ pps_search_context_constructed (GObject *object)
 	PpsSearchContextPrivate *priv = GET_PRIVATE (context);
 
 	G_OBJECT_CLASS (pps_search_context_parent_class)->constructed (object);
-
-	g_object_add_weak_pointer (G_OBJECT (priv->model),
-	                           (gpointer) &priv->model);
 
 	pps_search_context_setup_document (context, pps_document_model_get_document (priv->model));
 	g_signal_connect_object (priv->model, "notify::document",

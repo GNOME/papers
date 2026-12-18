@@ -138,6 +138,7 @@ pps_attachment_context_dispose (GObject *object)
 
 	pps_attachment_context_clear_job (context);
 	g_clear_object (&priv->attachment_model);
+	g_clear_weak_pointer (&priv->document_model);
 
 	G_OBJECT_CLASS (pps_attachment_context_parent_class)->dispose (object);
 }
@@ -161,7 +162,7 @@ pps_attachment_context_set_property (GObject *object,
 
 	switch (prop_id) {
 	case PROP_DOCUMENT_MODEL:
-		priv->document_model = g_value_get_object (value);
+		g_set_weak_pointer (&priv->document_model, g_value_get_object (value));
 		break;
 	default:
 		G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
@@ -175,9 +176,6 @@ pps_attachment_context_constructed (GObject *object)
 	PpsAttachmentContextPrivate *priv = GET_PRIVATE (context);
 
 	G_OBJECT_CLASS (pps_attachment_context_parent_class)->constructed (object);
-
-	g_object_add_weak_pointer (G_OBJECT (priv->document_model),
-	                           (gpointer) &priv->document_model);
 
 	pps_attachment_context_setup_document (context, pps_document_model_get_document (priv->document_model));
 	g_signal_connect_object (priv->document_model, "notify::document",

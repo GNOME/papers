@@ -205,6 +205,7 @@ pps_annotations_context_dispose (GObject *object)
 
 	pps_annotations_context_clear_job (self);
 	g_clear_object (&priv->annots_model);
+	g_clear_weak_pointer (&priv->model);
 
 	G_OBJECT_CLASS (pps_annotations_context_parent_class)->dispose (object);
 }
@@ -220,7 +221,7 @@ pps_annotations_context_set_property (GObject *object,
 
 	switch (prop_id) {
 	case PROP_DOCUMENT_MODEL:
-		priv->model = g_value_get_object (value);
+		g_set_weak_pointer (&priv->model, g_value_get_object (value));
 		break;
 	case PROP_UNDO_CONTEXT:
 		priv->undo_context = g_value_get_object (value);
@@ -237,9 +238,6 @@ pps_annotations_context_constructed (GObject *object)
 	PpsAnnotationsContextPrivate *priv = GET_PRIVATE (self);
 
 	G_OBJECT_CLASS (pps_annotations_context_parent_class)->constructed (object);
-
-	g_object_add_weak_pointer (G_OBJECT (priv->model),
-	                           (gpointer) &priv->model);
 
 	pps_annotations_context_setup_document (self, pps_document_model_get_document (priv->model));
 	g_signal_connect_object (priv->model, "notify::document",
