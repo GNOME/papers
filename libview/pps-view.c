@@ -2594,7 +2594,7 @@ pps_view_create_annotation_window (PpsView *view,
 	window = pps_annotation_window_new (annot, parent);
 	g_object_set_data_full (G_OBJECT (annot), "popup",
 	                        g_object_ref_sink (window),
-	                        NULL);
+	                        g_object_unref);
 
 	pps_annotation_window_set_enable_spellchecking (PPS_ANNOTATION_WINDOW (window),
 	                                                priv->enable_spellchecking);
