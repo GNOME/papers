@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: evince\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/papers/issues/\n"
-"POT-Creation-Date: 2026-11-25 21:24+0000\n"
-"PO-Revision-Date: 2026-08-28 07:46+0200\n"
+"POT-Creation-Date: 2026-12-17 05:47+0000\n"
+"PO-Revision-Date: 2026-12-26 16:53+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: slovenčina <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -126,15 +126,15 @@ msgstr ""
 
 #: data/org.gnome.Papers.gschema.xml:110
 msgid "Last used signature ID"
-msgstr "ID naposledy použitého podpisu"
+msgstr "Identifikátor naposledy použitého podpisu"
 
 #: data/org.gnome.Papers.gschema.xml:111
 msgid "ID of the signature most recently used for manual signing"
-msgstr "ID podpisu naposledy použitého na ručné podpisovanie"
+msgstr "Identifikátor podpisu naposledy použitého pri ručnom podpisovaní"
 
 #: data/org.gnome.Papers.gschema.xml:115
 msgid "Last placed signature scale"
-msgstr "Mierka naposledy umiestneného podpisu"
+msgstr "Mierka naposledy vloženého podpisu"
 
 #: data/org.gnome.Papers.gschema.xml:122
 msgid "Previewer window height"
@@ -195,7 +195,7 @@ msgstr "editor"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:24
 msgid "editing"
-msgstr "úprava"
+msgstr "úpravy"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:25
 msgid "forms"
@@ -204,17 +204,17 @@ msgstr "formuláre"
 # toolbutton group; sidebar page label
 #: data/org.gnome.Papers.metainfo.xml.in.in:26
 msgid "annotate"
-msgstr "anotovať"
+msgstr "pridať poznámku"
 
 # toolbutton group; sidebar page label
 #: data/org.gnome.Papers.metainfo.xml.in.in:27
 msgid "annotations"
-msgstr "anotácie"
+msgstr "poznámky"
 
 # toolbutton group; sidebar page label
 #: data/org.gnome.Papers.metainfo.xml.in.in:28
 msgid "annotating"
-msgstr "anotovanie"
+msgstr "pridávanie poznámok"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:29
 msgid "digital signing"
@@ -230,7 +230,7 @@ msgstr "rukopis"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:32
 msgid "handwritten"
-msgstr "ručne písané"
+msgstr "rukou písané"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:33
 msgid "ink"
@@ -259,7 +259,7 @@ msgstr "zvýrazňovanie"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:39
 msgid "underline"
-msgstr "podčiarknutie"
+msgstr "podčiarknuť"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:40
 msgid "underlining"
@@ -268,11 +268,11 @@ msgstr "podčiarkovanie"
 # tooltip
 #: data/org.gnome.Papers.metainfo.xml.in.in:41
 msgid "strikethrough"
-msgstr "preškrtnutie"
+msgstr "prečiarknutie"
 
 # PM: V prvom prípade by to mala byť asi Tlač
 # * https://bugzilla.gnome.org/show_bug.cgi?id=693095
-#  1. dialog title; 2. action entry
+#  1. dialog title; 2. action entry
 #: data/org.gnome.Papers.metainfo.xml.in.in:42
 msgid "printing"
 msgstr "tlač"
@@ -636,7 +636,7 @@ msgstr "default:mm"
 #: libdocument/pps-document-info.c:258
 #, c-format
 msgid "%i-%i"
-msgstr "%i-%i"
+msgstr "%i – %i"
 
 #. Note to translators: this is a separator that separates two or more page ranges,
 #. * or individual page numbers (e.g. 1, 3-7, 9, 11-12)
@@ -789,7 +789,7 @@ msgstr "_Zavrieť"
 
 # PM: V prvom prípade by to mala byť asi Tlač
 # * https://bugzilla.gnome.org/show_bug.cgi?id=693095
-#  1. dialog title; 2. action entry
+#  1. dialog title; 2. action entry
 #. translators: Title of the print dialog
 #: libview/pps-print-operation.c:1413
 msgid "Print"
@@ -1034,7 +1034,7 @@ msgstr "Počet stránok"
 
 # PM: V prvom prípade by to mala byť asi Tlač
 # * https://bugzilla.gnome.org/show_bug.cgi?id=693095
-#  1. dialog title; 2. action entry
+#  1. dialog title; 2. action entry
 #: previewer/pps-previewer-window.blp:38
 msgid "_Print"
 msgstr "_Tlač"
@@ -1100,11 +1100,11 @@ msgstr "Kľúčové slová"
 # atk object
 #: nautilus/pps-nautilus-extension.h:50 shell/src/properties_general.rs:304
 msgid "Document produced with"
-msgstr "Dokument vytvorený pomocou"
+msgstr "Nástroj na vytvorenie dokumentu"
 
 #: nautilus/pps-nautilus-extension.h:51 shell/src/properties_general.rs:305
 msgid "Source file created with"
-msgstr "Zdrojový súbor vytvorený pomocou"
+msgstr "Nástroj na vytvorenie zdrojového súboru"
 
 #: nautilus/pps-nautilus-extension.h:52 shell/src/properties_general.rs:316
 msgid "Created"
@@ -1143,7 +1143,7 @@ msgstr "Veľkosť papiera"
 msgid "Size"
 msgstr "Veľkosť"
 
-#  window title
+#  window title
 #: shell/resources/pps-annotation-properties-dialog.blp:5
 msgctxt "Title of the dialog shown to edit properties of a given annotation."
 msgid "Annotation Properties"
@@ -1313,7 +1313,7 @@ msgstr "Nastavenie písma"
 
 #: shell/resources/pps-document-view.blp:399
 msgid "Highlight Stroke Size"
-msgstr "Hrúbka ťahu zvýrazňovača"
+msgstr "Nastaví hrúbku ťahu zvýrazňovača"
 
 #: shell/resources/pps-document-view.blp:432
 msgid "Pencil Size"
@@ -1322,7 +1322,7 @@ msgstr "Veľkosť ceruzky"
 # toolbutton group; sidebar page label
 #: shell/resources/pps-document-view.blp:444
 msgid "Eraser Settings"
-msgstr "Nastavenia gumy"
+msgstr "Zobrazí nastavenia gumy"
 
 #: shell/resources/pps-document-view.blp:460
 msgid "Change Eraser Radius"
@@ -1564,7 +1564,7 @@ msgstr "Spravovať podpisy…"
 
 #: shell/resources/pps-document-view.blp:1451
 msgid "No Signatures Yet"
-msgstr "Zatiaľ žiadne podpisy"
+msgstr "Zatiaľ nemáte žiadne podpisy"
 
 #: shell/resources/pps-document-view.blp:1461
 #: shell/resources/pps-visual-signature-chooser.blp:31
@@ -1928,7 +1928,7 @@ msgctxt "shortcut window"
 msgid "Fit Width"
 msgstr "Prispôsobenie šírke"
 
-#  priblizenie
+#  priblizenie
 #: shell/resources/pps-shortcuts-dialog.blp:121
 msgctxt "shortcut window"
 msgid "Automatic Zoom"
@@ -2165,7 +2165,7 @@ msgstr "Biela obrazovka"
 msgid "No Annotations"
 msgstr "Bez poznámok"
 
-#  window title
+#  window title
 #: shell/resources/pps-sidebar-annotations.blp:66
 msgid "Annotation Properties"
 msgstr "Vlastnosti poznámky"
@@ -2197,20 +2197,20 @@ msgstr "Náhľady"
 
 #: shell/resources/pps-signature-drawing-widget.blp:19
 msgid "Draw your signature here"
-msgstr "Nakreslite sem svoj podpis"
+msgstr "Sem nakreslite svoj podpis"
 
 #: shell/resources/pps-signature-drawing-widget.blp:47
 #: shell/src/visual_signature_chooser.rs:374
 msgid "Undo"
-msgstr "Vrátiť späť"
+msgstr "Vráti poslednú zmenu"
 
 #: shell/resources/pps-signature-drawing-widget.blp:58
 msgid "Redo"
-msgstr "Zopakovať"
+msgstr "Zopakuje vrátenú zmenu"
 
 #: shell/resources/pps-signature-drawing-widget.blp:70
 msgid "Import signature image"
-msgstr "Importovať obrázok podpisu"
+msgstr "Importuje obrázok podpisu"
 
 #: shell/resources/pps-signature-drawing-widget.blp:86
 msgid "Import"
@@ -2224,11 +2224,11 @@ msgstr "_Vložiť"
 #: shell/resources/pps-sign-manually-dialog.blp:5
 #: shell/resources/pps-sign-manually-dialog.blp:12
 msgid "Manage Signatures"
-msgstr "Spravovať podpisy"
+msgstr "Správa podpisov"
 
 #: shell/resources/pps-sign-manually-dialog.blp:32
 msgid "Edit Signature"
-msgstr "Upraviť podpis"
+msgstr "Úprava podpisu"
 
 #: shell/resources/pps-visual-signature-chooser.blp:21
 msgid "No Signatures"
@@ -2236,12 +2236,12 @@ msgstr "Žiadne podpisy"
 
 #: shell/resources/pps-visual-signature-chooser.blp:22
 msgid "Create a signature by drawing or opening an image"
-msgstr "Vytvorte podpis nakreslením alebo otvorením obrázka"
+msgstr "Podpis vytvoríte tak, že ho nakreslíte alebo otvoríte obrázok s podpisom."
 
 # filechooser dialog title
 #: shell/resources/pps-window.blp:43
 msgid "Open a Document"
-msgstr "Otvoriť dokument"
+msgstr "Otvorenie dokumentu"
 
 #: shell/resources/pps-window.blp:44
 msgid "Drag and drop documents here"
@@ -2255,7 +2255,7 @@ msgstr "_Otvoriť…"
 #: shell/resources/pps-window.blp:51
 msgctxt "tooltip"
 msgid "Open a Document"
-msgstr "Otvoriť dokument"
+msgstr "Otvorí dokument"
 
 #: shell/resources/pps-window.blp:71
 msgid "Unable to Open Document"
@@ -2545,7 +2545,7 @@ msgstr "Dátum a čas"
 
 #: shell/src/signature_drawing_widget.rs:113
 msgid "Choose Signature Image"
-msgstr "Vybrať obrázok podpisu"
+msgstr "Výber obrázka podpisu"
 
 # filechooser dialog title
 #: shell/src/signature_drawing_widget.rs:121
@@ -2554,11 +2554,11 @@ msgstr "Obrázky"
 
 #: shell/src/visual_signature_chooser.rs:288
 msgid "Edit signature"
-msgstr "Upraviť podpis"
+msgstr "Upraví podpis"
 
 #: shell/src/visual_signature_chooser.rs:314
 msgid "Remove signature"
-msgstr "Odstrániť podpis"
+msgstr "Odstráni podpis"
 
 #: shell/src/visual_signature_chooser.rs:373
 msgid "Signature Deleted"
@@ -2570,7 +2570,7 @@ msgstr "Ak znovu načítate dokument, tak sa zmeny natrvalo stratia."
 
 #: shell/src/window.rs:253
 msgid "File changed outside Document Viewer. Reload document?"
-msgstr "Súbor bol zmenený mimo prehliadača dokumentov. Načítať dokument znova?"
+msgstr "Súbor sa zmenil mimo aplikácie Prehliadač dokumentov. Načítať dokument znova?"
 
 #: shell/src/window.rs:261
 msgid "_No"
@@ -2583,20 +2583,17 @@ msgstr "_Znovu načítať"
 
 #: shell/src/window.rs:559
 msgid "Failed to Load Remote File."
-msgstr "Nepodarilo sa načítať vzdialený súbor."
+msgstr "Vzdialený súbor sa nepodarilo načítať."
 
 #: shell/src/window.rs:728
 msgid "Failed to Reload Document."
-msgstr "Nepodarilo sa znova načítať dokument."
+msgstr "Dokument sa nepodarilo znova načítať."
 
 #~ msgid "Producer"
 #~ msgstr "Výrobca"
 
 #~ msgid "Creator"
 #~ msgstr "Tvorca"
-
-#~ msgid "Signature Information"
-#~ msgstr "Informácie o podpise"
 
 #~ msgid "View Details…"
 #~ msgstr "Zobraziť podrobnosti…"
@@ -2623,9 +2620,6 @@ msgstr "Nepodarilo sa znova načítať dokument."
 
 #~ msgid "Signed by"
 #~ msgstr "Podpísaný od"
-
-#~ msgid "Signature is valid."
-#~ msgstr "Podpis je platný."
 
 #~ msgid "Signature is invalid."
 #~ msgstr "Podpis nie je platný."
