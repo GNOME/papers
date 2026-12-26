@@ -2,28 +2,28 @@
 # Copyright (C) 2026 papers's COPYRIGHT HOLDER
 # This file is distributed under the same license as the papers package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: papers main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/papers/issues/\n"
-"POT-Creation-Date: 2026-11-01 20:54+0000\n"
-"PO-Revision-Date: 2026-11-05 15:52+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"POT-Creation-Date: 2026-10-09 13:11+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
 #. Manually set name and icon
 #: data/org.gnome.Papers.desktop.in.in:2
 #: data/org.gnome.Papers.metainfo.xml.in.in:9
 #: shell/resources/pps-document-view.blp:88
 #: shell/resources/pps-loader-view.blp:10 shell/src/application.rs:47
-#: shell/src/application.rs:382
+#: shell/src/application.rs:389
 msgid "Document Viewer"
 msgstr "Sənəd görüntüləyicisi"
 
@@ -31,7 +31,8 @@ msgstr "Sənəd görüntüləyicisi"
 msgid "View multi-page documents"
 msgstr "Çox səhifəli sənədlərə bax"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.Papers.desktop.in.in:5
 msgid "pdf;djvu;tiff;document;presentation;viewer;papers;"
 msgstr "pdf;djvu;tiff;sənəd;prezentasiya;baxıcı;kağızlar;papers;viewer;"
@@ -42,11 +43,12 @@ msgstr "Yeni pəncərə"
 
 #: data/org.gnome.Papers.gschema.xml:14
 msgid "Override document restrictions"
-msgstr ""
+msgstr "Sənəd məhdudiyyətlərini nəzərə alma"
 
 #: data/org.gnome.Papers.gschema.xml:15
 msgid "Override document restrictions, like restriction to copy or to print."
 msgstr ""
+"Kopyalama və ya çap məhdudiyyəti kimi sənəd məhdudiyyətlərini nəzərə alma."
 
 #: data/org.gnome.Papers.gschema.xml:19
 msgid "The URI of the directory last used to open or save a document"
@@ -56,7 +58,8 @@ msgstr ""
 
 #: data/org.gnome.Papers.gschema.xml:23
 msgid "The URI of the directory last used to save a picture"
-msgstr "Şəkli yadda saxlamaq üçün sonuncu dəfə istifadə edilən kataloqun URI-ı"
+msgstr ""
+"Şəkli yadda saxlamaq üçün sonuncu dəfə istifadə edilən kataloqun URI-ı"
 
 #: data/org.gnome.Papers.gschema.xml:27
 msgid "Page cache size in MiB"
@@ -86,13 +89,13 @@ msgstr ""
 
 #: data/org.gnome.Papers.gschema.xml:61
 msgid "Set the default zoom level to display a document."
-msgstr "Sənədi göstərmək üçün varsayılan miqyas səviyyəsini təyin et."
+msgstr "Sənədi göstərmək üçün standart miqyas səviyyəsini təyin et."
 
 #: data/org.gnome.Papers.gschema.xml:65
 msgid ""
 "Display the document as a continuous stream of pages instead of page at a "
 "time."
-msgstr ""
+msgstr "Sənədi bir-bir səhifələrlə deyil, fasiləsiz səhifə axını kimi göstər."
 
 #: data/org.gnome.Papers.gschema.xml:69
 msgid "Show two pages side by side."
@@ -112,7 +115,7 @@ msgstr "Son istifadə olunmuş imza ID nömrəsi"
 
 #: data/org.gnome.Papers.gschema.xml:111
 msgid "ID of the signature most recently used for manual signing"
-msgstr ""
+msgstr "Əl ilə imzalama üçün ən son istifadə edilmiş imzanın identifikatoru"
 
 #: data/org.gnome.Papers.gschema.xml:115
 msgid "Last placed signature scale"
@@ -288,7 +291,7 @@ msgstr "Çağdaş və rəngli açıqlama siyahısı"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:77
 msgid "Big thumbnails in the sidebar"
-msgstr ""
+msgstr "Yan paneldə böyük miniatürlər"
 
 #: data/org.gnome.Papers.metainfo.xml.in.in:81
 msgid "All search actions are contained in the sidebar"
@@ -333,6 +336,8 @@ msgid ""
 "libarchive lacks support for this comic book’s compression, please contact "
 "your distributor"
 msgstr ""
+"libarchive bu komiksin sıxılma üsulunu dəstəkləmir, distribütorunuzla əlaqə "
+"saxlayın"
 
 #: libdocument/backend/comics/comics-document.c:348
 msgid "Can not get local path for archive"
@@ -353,11 +358,11 @@ msgstr "DjVu sənədi uyğun olmayan formatdadır"
 
 #: libdocument/backend/djvu/djvu-document.c:263
 msgid ""
-"The document is composed of several files. One or more of these files cannot "
-"be accessed."
+"The document is composed of several files. One or more of these files cannot"
+" be accessed."
 msgstr ""
-"Sənəd bir neçə fayldan ibarətdir. Bu fayllardan bir və ya bir neçəsi əlçatan "
-"deyil."
+"Sənəd bir neçə fayldan ibarətdir. Bu fayllardan bir və ya bir neçəsi əlçatan"
+" deyil."
 
 #: libdocument/backend/djvu/org.gnome.Papers.DjvuDocument.papers-backend.desktop.in.in:3
 #: libdocument/backend/djvu/org.gnome.Papers.DjvuDocument.metainfo.xml.in.in:5
@@ -405,7 +410,7 @@ msgstr "Type 3"
 
 #: libdocument/backend/pdf/pps-poppler.c:856
 msgid "TrueType"
-msgstr ""
+msgstr "TrueType"
 
 #: libdocument/backend/pdf/pps-poppler.c:858
 msgid "Type 1 (CID)"
@@ -425,14 +430,18 @@ msgstr "Naməlum şrift növü"
 
 #: libdocument/backend/pdf/pps-poppler.c:908
 msgid ""
-"This document contains non-embedded fonts that are not from the PDF Standard "
-"14 fonts. If the substitute fonts selected by fontconfig are not the same as "
-"the fonts used to create the PDF, the rendering may not be correct."
+"This document contains non-embedded fonts that are not from the PDF Standard"
+" 14 fonts. If the substitute fonts selected by fontconfig are not the same "
+"as the fonts used to create the PDF, the rendering may not be correct."
 msgstr ""
+"Bu sənəddə PDF standartının 14 şriftinə daxil olmayan, sənədə "
+"yerləşdirilməmiş şriftlər var. fontconfig tərəfindən seçilmiş əvəzedici "
+"şriftlər PDF-i yaratmaq üçün istifadə edilmiş şriftlərlə eyni deyilsə, "
+"görüntü düzgün olmaya bilər."
 
 #: libdocument/backend/pdf/pps-poppler.c:913
 msgid "All fonts are either standard or embedded."
-msgstr ""
+msgstr "Bütün şriftlər ya standartdır, ya da yerləşdirilib."
 
 #: libdocument/backend/pdf/pps-poppler.c:949
 msgid "No name"
@@ -441,30 +450,28 @@ msgstr "Adsız"
 #. translators: When a font type does not have
 #. encoding information or it is unknown.  Example:
 #. Encoding: None
-#.
-#: libdocument/backend/pdf/pps-poppler.c:958 libview/pps-print-operation.c:1879
-#: shell/src/properties_general.rs:85 shell/src/properties_general.rs:235
-#: shell/src/properties_general.rs:370
+#: libdocument/backend/pdf/pps-poppler.c:958
+#: libview/pps-print-operation.c:1878 shell/src/properties_general.rs:85
+#: shell/src/properties_general.rs:235 shell/src/properties_general.rs:370
 msgid "None"
 msgstr "Heç biri"
 
 #: libdocument/backend/pdf/pps-poppler.c:966
 msgid "Embedded subset"
-msgstr ""
+msgstr "Yerləşdirilmiş alt dəst"
 
 #: libdocument/backend/pdf/pps-poppler.c:968
 msgid "Embedded"
-msgstr ""
+msgstr "Yerləşdirilib"
 
 #: libdocument/backend/pdf/pps-poppler.c:970
 msgid "Not embedded"
-msgstr ""
+msgstr "Yerləşdirilməyib"
 
 #. Translators: string starting with a space
 #. * because it is directly appended to the font
 #. * type. Example:
 #. * "Type 1 (One of the Standard 14 Fonts)"
-#.
 #: libdocument/backend/pdf/pps-poppler.c:977
 msgid " (One of the Standard 14 Fonts)"
 msgstr " (Standart 14 şriftdən biridir)"
@@ -473,7 +480,6 @@ msgstr " (Standart 14 şriftdən biridir)"
 #. * because it is directly appended to the font
 #. * type. Example:
 #. * "TrueType (Not one of the Standard 14 Fonts)"
-#.
 #: libdocument/backend/pdf/pps-poppler.c:984
 msgid " (Not one of the Standard 14 Fonts)"
 msgstr " (Standart 14 şriftdən biri deyil)"
@@ -487,7 +493,6 @@ msgstr " (Standart 14 şriftdən biri deyil)"
 #. * Not embedded
 #. * Substituting with TeXGyreTermes-Regular
 #. * (/usr/share/textmf/.../texgyretermes-regular.otf)
-#.
 #: libdocument/backend/pdf/pps-poppler.c:1003
 #, c-format
 msgid ""
@@ -497,6 +502,11 @@ msgid ""
 "Substituting with <b>%s</b>\n"
 "(%s)"
 msgstr ""
+"%s%s\n"
+"Kodlaşdırma: %s\n"
+"%s\n"
+"<b>%s</b> ilə əvəz edilir\n"
+"(%s)"
 
 #. Translators: string is a concatenation of previous
 #. * translated strings to indicate the fonts properties
@@ -506,7 +516,6 @@ msgstr ""
 #. * TrueType (CID)
 #. * Encoding: Custom
 #. * Embedded subset
-#.
 #: libdocument/backend/pdf/pps-poppler.c:1021
 #, c-format
 msgid ""
@@ -564,20 +573,22 @@ msgstr "Bütün fayllar"
 #. * want inches, otherwise translate to default:mm.
 #. * Do *not* translate it to "predefinito:mm", if it
 #. * it isn't default:mm or default:inch it will not work
-#.
 #: libdocument/pps-document-info.c:200
 msgid "default:mm"
-msgstr "varsayılan:mm"
+msgstr "default:mm"
 
-#. Note to translators: this string makes a range of pages that have a certain size,
-#. * the first and the second placeholders %i are the start and the end of this range
+#. Note to translators: this string makes a range of pages that have a certain
+#. size,
+#. * the first and the second placeholders %i are the start and the end of
+#. this range
 #. * (e.g. 1-5), and the minus sign separates them
 #: libdocument/pps-document-info.c:258
 #, c-format
 msgid "%i-%i"
 msgstr "%i-%i"
 
-#. Note to translators: this is a separator that separates two or more page ranges,
+#. Note to translators: this is a separator that separates two or more page
+#. ranges,
 #. * or individual page numbers (e.g. 1, 3-7, 9, 11-12)
 #: libdocument/pps-document-info.c:264
 msgid ", "
@@ -613,9 +624,11 @@ msgstr "%s, Portrait (%s)"
 msgid "%s, Landscape (%s)"
 msgstr "%s, Üfüqi (%s)"
 
-#. Note to translators: the first placeholder %s is the singular or plural form of the word "Page",
+#. Note to translators: the first placeholder %s is the singular or plural
+#. form of the word "Page",
 #. * the second placeholder is a page number or range(e.g. "1, 5-12"),
-#. * the third placeholder is the page format (e.g. US Letter, Portrait (8.50 × 11.00 inch))
+#. * the third placeholder is the page format (e.g. US Letter, Portrait (8.50
+#. × 11.00 inch))
 #: libdocument/pps-document-info.c:397
 #, c-format
 msgid "%s %s: %s"
@@ -661,17 +674,17 @@ msgstr "Qeydi redaktə et"
 #: libview/pps-jobs.c:399
 #, c-format
 msgid "Failed to render page %d: %s"
-msgstr ""
+msgstr "%d. səhifəni göstərmək mümkün olmadı: %s"
 
 #: libview/pps-jobs.c:406
 #, c-format
 msgid "Failed to render page %d"
-msgstr ""
+msgstr "%d. səhifəni göstərmək mümkün olmadı"
 
 #: libview/pps-jobs.c:625
 #, c-format
 msgid "Failed to create thumbnail for page %d"
-msgstr ""
+msgstr "%d. səhifə üçün miniatür yaratmaq mümkün olmadı"
 
 #: libview/pps-jobs.c:1602
 #, c-format
@@ -712,8 +725,8 @@ msgstr "Çap aralığı seçiminə heç bir səhifə daxil deyil"
 
 #. show close if the certificate is null, or if no cert is found
 #: libview/pps-print-operation.c:1336 previewer/pps-previewer-window.blp:83
-#: shell/resources/pps-document-view.blp:791 shell/resources/pps-window.blp:138
-#: shell/src/document_view/io.rs:572
+#: shell/resources/pps-document-view.blp:791
+#: shell/resources/pps-window.blp:138 shell/src/document_view/io.rs:572
 msgid "_Close"
 msgstr "_Bağla"
 
@@ -722,47 +735,53 @@ msgstr "_Bağla"
 msgid "Print"
 msgstr "Çap et"
 
-#: libview/pps-print-operation.c:1872
+#: libview/pps-print-operation.c:1871
 msgid "Page Scaling:"
 msgstr "Səhifə miqyası:"
 
-#: libview/pps-print-operation.c:1880
+#: libview/pps-print-operation.c:1879
 msgid "Shrink to Printable Area"
-msgstr ""
+msgstr "Çap sahəsinə qədər kiçilt"
 
-#: libview/pps-print-operation.c:1881
+#: libview/pps-print-operation.c:1880
 msgid "Fit to Printable Area"
 msgstr "Çap olunabilən əraziyə uyğunlaşdır"
 
-#: libview/pps-print-operation.c:1888
+#: libview/pps-print-operation.c:1887
 msgid ""
-"Scale document pages to fit the selected printer page. Select from one of "
-"the following:\n"
+"Scale document pages to fit the selected printer page. Select from one of the following:\n"
 "\n"
 "• “None”: No page scaling is performed.\n"
 "\n"
-"• “Shrink to Printable Area”: Document pages larger than the printable area "
-"are reduced to fit the printable area of the printer page.\n"
+"• “Shrink to Printable Area”: Document pages larger than the printable area are reduced to fit the printable area of the printer page.\n"
 "\n"
-"• “Fit to Printable Area”: Document pages are enlarged or reduced as "
-"required to fit the printable area of the printer page.\n"
+"• “Fit to Printable Area”: Document pages are enlarged or reduced as required to fit the printable area of the printer page.\n"
 msgstr ""
+"Sənəd səhifələrini seçilmiş çap səhifəsinə uyğunlaşdır. Aşağıdakılardan birini seçin:\n"
+"\n"
+"• “Heç biri”: Səhifə miqyası dəyişdirilmir.\n"
+"\n"
+"• “Çap sahəsinə qədər kiçilt”: Çap sahəsindən böyük olan sənəd səhifələri çap səhifəsinin çap sahəsinə sığacaq qədər kiçildilir.\n"
+"\n"
+"• “Çap sahəsinə uyğunlaşdır”: Sənəd səhifələri çap səhifəsinin çap sahəsinə uyğun olaraq lazım gəldikdə böyüdülür və ya kiçildilir.\n"
 
-#: libview/pps-print-operation.c:1899
+#: libview/pps-print-operation.c:1898
 msgid "Auto Rotate and Center"
 msgstr "Avtomatik fırlat və mərkəzlə"
 
-#: libview/pps-print-operation.c:1902
+#: libview/pps-print-operation.c:1901
 msgid ""
 "Rotate printer page orientation of each page to match orientation of each "
 "document page. Document pages will be centered within the printer page."
 msgstr ""
+"Hər çap səhifəsinin yönümünü müvafiq sənəd səhifəsinin yönümünə uyğun "
+"döndər. Sənəd səhifələri çap səhifəsinin mərkəzində yerləşdiriləcək."
 
-#: libview/pps-print-operation.c:1906
+#: libview/pps-print-operation.c:1905
 msgid "Select page size using document page size"
 msgstr "Sənəd səhifə ölçüsündən istifadə edərək səhifə ölçüsünü seç"
 
-#: libview/pps-print-operation.c:1908
+#: libview/pps-print-operation.c:1907
 msgid ""
 "When enabled, each page will be printed on the same size paper as the "
 "document page."
@@ -770,17 +789,17 @@ msgstr ""
 "Aktiv edildikdə hər səhifə sənəd səhifəsi ilə eyni ölçüdə kağızda çap "
 "ediləcək."
 
-#: libview/pps-print-operation.c:1912
+#: libview/pps-print-operation.c:1911
 msgid "Draw border around pages"
 msgstr "Səhifələr ətrafında sərhəd çəkin"
 
-#: libview/pps-print-operation.c:1914
+#: libview/pps-print-operation.c:1913
 msgid "When enabled, a border will be drawn around each page."
 msgstr "Aktiv edildikdə hər səhifənin ətrafında haşiyə çəkiləcək."
 
-#: libview/pps-print-operation.c:2011
+#: libview/pps-print-operation.c:2010
 msgid "Page Handling"
-msgstr ""
+msgstr "Səhifə idarəsi"
 
 #: libview/pps-view.c:2140
 msgid "Go to first page"
@@ -837,7 +856,7 @@ msgstr "Təqdimat rejimində çalışır"
 
 #: libview/pps-view-presentation.c:875
 msgid "End of presentation. Press Esc or click to exit."
-msgstr ""
+msgstr "Təqdimatın sonu. Çıxmaq üçün Esc düyməsini basın və ya klikləyin."
 
 #: libview/pps-view-presentation.blp:49
 msgid "Jump to page:"
@@ -863,7 +882,7 @@ msgstr "Müvəqqəti faylı sil"
 
 #: previewer/pps-previewer.c:34
 msgid "File specifying print settings"
-msgstr ""
+msgstr "Çap tənzimləmələrini göstərən fayl"
 
 #: previewer/pps-previewer.c:34
 msgid "FILE"
@@ -871,11 +890,11 @@ msgstr "FAYL"
 
 #: previewer/pps-previewer.c:36
 msgid "File descriptor of input file"
-msgstr ""
+msgstr "Giriş faylının fayl deskriptoru"
 
 #: previewer/pps-previewer.c:36 previewer/pps-previewer.c:40
 msgid "FD"
-msgstr ""
+msgstr "FD"
 
 #: previewer/pps-previewer.c:38
 msgid "MIME type of input file"
@@ -887,7 +906,7 @@ msgstr "NÖV"
 
 #: previewer/pps-previewer.c:40
 msgid "File descriptor of print settings file"
-msgstr ""
+msgstr "Çap tənzimləmələri faylının fayl deskriptoru"
 
 #: previewer/pps-previewer.c:263 previewer/pps-previewer.c:279
 msgid "GNOME Document Previewer"
@@ -909,7 +928,7 @@ msgstr "Kağızlar"
 
 #: previewer/pps-previewer-window.blp:21
 msgid "Previous Page"
-msgstr "Öncəki səhifə"
+msgstr "Əvvəlki səhifə"
 
 #: previewer/pps-previewer-window.blp:27
 msgid "Next Page"
@@ -1052,7 +1071,7 @@ msgstr "Açar"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:54
 msgid "Help"
-msgstr "Yardım"
+msgstr "Kömək"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:55
 msgid "New Paragraph"
@@ -1076,7 +1095,7 @@ msgstr "Çevrə"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:70
 msgid "_Markup Type"
-msgstr ""
+msgstr "_Annotasiya növü"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:75
 #: shell/resources/pps-document-view.blp:490
@@ -1085,7 +1104,7 @@ msgstr "Vurğula"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:76
 msgid "Strike out"
-msgstr ""
+msgstr "Üstündən xətt çək"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:77
 msgid "Underline"
@@ -1105,9 +1124,10 @@ msgstr "_Sürüşdürmə zamanı avtomatik üzə çıxart"
 
 #: shell/resources/pps-annotation-properties-dialog.blp:96
 msgid "Pop up note while scrolling the document"
-msgstr ""
+msgstr "Sənədi sürüşdürərkən qeydi aç"
 
-#. Translators: Translators: This is an action (a verb in English) that opens the sidebar to start a search
+#. Translators: Translators: This is an action (a verb in English) that opens
+#. the sidebar to start a search
 #: shell/resources/pps-document-view.blp:79
 msgid "Search"
 msgstr "Axtar"
@@ -1118,11 +1138,11 @@ msgstr "Əsas menyu"
 
 #: shell/resources/pps-document-view.blp:113
 msgid "Thumbnails"
-msgstr ""
+msgstr "Miniatürlər"
 
 #: shell/resources/pps-document-view.blp:124
 msgid "Outline"
-msgstr ""
+msgstr "Məzmun strukturu"
 
 #: shell/resources/pps-document-view.blp:136
 msgid "Annotations"
@@ -1138,7 +1158,7 @@ msgstr "Qatlar"
 
 #: shell/resources/pps-document-view.blp:200
 msgid "Toggle Sidebar"
-msgstr "Yan çubuğu aç-bağla"
+msgstr "Yan paneli aç/bağla"
 
 #: shell/resources/pps-document-view.blp:206
 msgid "Document Menu"
@@ -1164,11 +1184,11 @@ msgstr "Rəng seç"
 
 #: shell/resources/pps-document-view.blp:363
 msgid "Font Settings"
-msgstr "Şrift ayarları"
+msgstr "Şrift tənzimləmələri"
 
 #: shell/resources/pps-document-view.blp:399
 msgid "Highlight Stroke Size"
-msgstr ""
+msgstr "Vurğulama cızığının ölçüsü"
 
 #: shell/resources/pps-document-view.blp:432
 msgid "Pencil Size"
@@ -1176,7 +1196,7 @@ msgstr "Sadə qələm ölçüsü"
 
 #: shell/resources/pps-document-view.blp:444
 msgid "Eraser Settings"
-msgstr "Pozan ayarları"
+msgstr "Pozan tənzimləmələri"
 
 #: shell/resources/pps-document-view.blp:460
 msgid "Change Eraser Radius"
@@ -1241,7 +1261,7 @@ msgstr "_Çapı dayandır və bağla"
 #: shell/src/document_view/io.rs:445 shell/src/document_view/io.rs:493
 #: shell/src/document_view/io.rs:871
 msgid "_Cancel"
-msgstr "_İmtina"
+msgstr "İ_mtina et"
 
 #: shell/resources/pps-document-view.blp:783
 msgid "Close _After Printing"
@@ -1255,15 +1275,18 @@ msgstr "Aç…"
 msgid "Ni_ght Mode"
 msgstr "_Gecə rejimi"
 
-#: shell/resources/pps-document-view.blp:812 shell/resources/pps-window.blp:145
+#: shell/resources/pps-document-view.blp:812
+#: shell/resources/pps-window.blp:145
 msgid "_Keyboard Shortcuts"
 msgstr "_Klaviatura qısayolları"
 
-#: shell/resources/pps-document-view.blp:817 shell/resources/pps-window.blp:150
+#: shell/resources/pps-document-view.blp:817
+#: shell/resources/pps-window.blp:150
 msgid "_Help"
-msgstr "_Yardım"
+msgstr "_Kömək"
 
-#: shell/resources/pps-document-view.blp:822 shell/resources/pps-window.blp:155
+#: shell/resources/pps-document-view.blp:822
+#: shell/resources/pps-window.blp:155
 msgid "_About Document Viewer"
 msgstr "Sənəd görüntüləyicisi _haqqında"
 
@@ -1351,7 +1374,7 @@ msgstr "Bənövşəyi"
 #: shell/resources/pps-document-view.blp:1097
 #: shell/resources/pps-document-view.blp:1243
 msgid "Blue"
-msgstr "Göy"
+msgstr "Mavi"
 
 #: shell/resources/pps-document-view.blp:1019
 #: shell/resources/pps-document-view.blp:1110
@@ -1362,7 +1385,7 @@ msgstr "Yaşıl"
 #: shell/resources/pps-document-view.blp:1045
 #: shell/resources/pps-document-view.blp:1195
 msgid "Yellow"
-msgstr "Yaşıl"
+msgstr "Sarı"
 
 #: shell/resources/pps-document-view.blp:1132
 #: shell/resources/pps-document-view.blp:1289
@@ -1374,7 +1397,7 @@ msgstr "İncə"
 #: shell/resources/pps-document-view.blp:1302
 #: shell/resources/pps-document-view.blp:1360
 msgid "Medium"
-msgstr ""
+msgstr "Orta"
 
 #: shell/resources/pps-document-view.blp:1156
 #: shell/resources/pps-document-view.blp:1314
@@ -1394,7 +1417,7 @@ msgstr "Mürəkkəbi sil"
 
 #: shell/resources/pps-document-view.blp:1403
 msgid "Erase Whole Strokes"
-msgstr ""
+msgstr "Cızıqları bütöv sil"
 
 #: shell/resources/pps-document-view.blp:1432
 msgid "Manage Signatures…"
@@ -1408,22 +1431,33 @@ msgstr "Hələ imza yoxdur"
 msgid "Add Signature"
 msgstr "İmza əlavə et"
 
-#. Translators: As a noun, this is describing the type of text marking annotation, as are squiggly, strikethrough, and underline. An adjective could also make sense as a translation. The letter in parenthesis marks the keyboard shortcut and should not be translated.
+#. Translators: As a noun, this is describing the type of text marking
+#. annotation, as are squiggly, strikethrough, and underline. An adjective
+#. could also make sense as a translation. The letter in parenthesis marks the
+#. keyboard shortcut and should not be translated.
 #: shell/resources/pps-document-view.blp:1509
 msgid "Highlight (h)"
 msgstr "Vurğula (h)"
 
-#. Translators: As a noun or adjective, this is describing the type of text marking annotation, as are highlight, squiggly, and underline. The letter in parenthesis marks the keyboard shortcut and should not be translated.
+#. Translators: As a noun or adjective, this is describing the type of text
+#. marking annotation, as are highlight, squiggly, and underline. The letter
+#. in parenthesis marks the keyboard shortcut and should not be translated.
 #: shell/resources/pps-document-view.blp:1525
 msgid "Strikethrough (k)"
 msgstr "Üzərindən xətt (k)"
 
-#. Translators: As a noun, this is describing the type of text marking annotation, as are highlight, squiggly, and strikethrough. An adjective could also make sense as a translation. The letter in parenthesis marks the keyboard shortcut and should not be translated.
+#. Translators: As a noun, this is describing the type of text marking
+#. annotation, as are highlight, squiggly, and strikethrough. An adjective
+#. could also make sense as a translation. The letter in parenthesis marks the
+#. keyboard shortcut and should not be translated.
 #: shell/resources/pps-document-view.blp:1541
 msgid "Underline (u)"
 msgstr "Altdan xətt (u)"
 
-#. Translators: As an adjective, this is describing the type of text marking annotation, as are highlight, strikethrough, and underline. A noun could also make sense as a translation. The letter in parenthesis marks the keyboard shortcut and should not be translated.
+#. Translators: As an adjective, this is describing the type of text marking
+#. annotation, as are highlight, strikethrough, and underline. A noun could
+#. also make sense as a translation. The letter in parenthesis marks the
+#. keyboard shortcut and should not be translated.
 #: shell/resources/pps-document-view.blp:1557
 msgid "Squiggly (q)"
 msgstr "Dalğalı (q)"
@@ -1454,7 +1488,7 @@ msgstr "Yeni _pəncərə aç"
 
 #: shell/resources/pps-document-view.blp:1686
 msgid "_Copy"
-msgstr "_Köçür"
+msgstr "_Kopyala"
 
 #: shell/resources/pps-document-view.blp:1691
 msgid "Select _All"
@@ -1522,7 +1556,7 @@ msgstr "Şifrə tələb olunur"
 
 #: shell/resources/pps-password-dialog.blp:9
 msgid "Cancel"
-msgstr "İmtina"
+msgstr "İmtina et"
 
 #: shell/resources/pps-password-dialog.blp:10
 msgid "Unlock"
@@ -1546,8 +1580,10 @@ msgstr "_Həmişəlik xatırla"
 
 #: shell/resources/pps-password-view.blp:18
 msgid ""
-"This document is locked and can only be read by entering the correct password"
-msgstr "Bu sənəd kilidlənib və yalnız düzgün şifrəni daxil etməklə oxuna bilər"
+"This document is locked and can only be read by entering the correct "
+"password"
+msgstr ""
+"Bu sənəd kilidlənib və yalnız düzgün şifrəni daxil etməklə oxuna bilər"
 
 #: shell/resources/pps-password-view.blp:23
 msgid "_Unlock Document"
@@ -1567,7 +1603,7 @@ msgstr "Əlavə məlumat"
 
 #: shell/resources/pps-properties-window.blp:5
 msgid "Properties"
-msgstr "Özəlliklər"
+msgstr "Xüsusiyyətlər"
 
 #: shell/resources/pps-properties-window.blp:23
 msgid "_Document"
@@ -1614,7 +1650,7 @@ msgstr "Sənəd aç"
 #: shell/resources/pps-shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Open Copy of Current Document"
-msgstr "Hazırki sənədin nüsxəsini aç"
+msgstr "Cari sənədin nüsxəsini aç"
 
 #: shell/resources/pps-shortcuts-dialog.blp:19
 msgctxt "shortcut window"
@@ -1624,17 +1660,17 @@ msgstr "Bununla aç…"
 #: shell/resources/pps-shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Save Copy of Current Document"
-msgstr "Hazırki sənədin nüsxəsini saxla"
+msgstr "Cari sənədin nüsxəsini saxla"
 
 #: shell/resources/pps-shortcuts-dialog.blp:29
 msgctxt "shortcut window"
 msgid "Print Current Document"
-msgstr "Hazırki sənədi çap et"
+msgstr "Cari sənədi çap et"
 
 #: shell/resources/pps-shortcuts-dialog.blp:34
 msgctxt "shortcut window"
 msgid "Close Current Document Window"
-msgstr "Hazırki sənəd pəncərəsini bağla"
+msgstr "Cari sənəd pəncərəsini bağla"
 
 #: shell/resources/pps-shortcuts-dialog.blp:40
 msgctxt "shortcut window"
@@ -1669,7 +1705,7 @@ msgstr "Seçim"
 #: shell/resources/pps-shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Copy"
-msgstr "Köçür"
+msgstr "Kopyala"
 
 #: shell/resources/pps-shortcuts-dialog.blp:72
 msgctxt "shortcut window"
@@ -1734,17 +1770,17 @@ msgstr "Naviqasiya"
 #: shell/resources/pps-shortcuts-dialog.blp:130
 msgctxt "shortcut window"
 msgid "Move Around Page"
-msgstr ""
+msgstr "Səhifədə hərəkət et"
 
 #: shell/resources/pps-shortcuts-dialog.blp:135
 msgctxt "shortcut window"
 msgid "Move Up/Down Page Several Lines"
-msgstr ""
+msgstr "Səhifədə bir neçə sətir yuxarı/aşağı get"
 
 #: shell/resources/pps-shortcuts-dialog.blp:140
 msgctxt "shortcut window"
 msgid "Previous Page"
-msgstr "Öncəki səhifə"
+msgstr "Əvvəlki səhifə"
 
 #: shell/resources/pps-shortcuts-dialog.blp:145
 msgctxt "shortcut window"
@@ -1889,7 +1925,7 @@ msgstr "Ümumi"
 #: shell/resources/pps-shortcuts-dialog.blp:283
 msgctxt "shortcut window"
 msgid "Help"
-msgstr "Yardım"
+msgstr "Kömək"
 
 #: shell/resources/pps-shortcuts-dialog.blp:288
 msgctxt "shortcut window"
@@ -1990,46 +2026,46 @@ msgstr "© 1996–2025 \"Kağızlar\" müəllifləri"
 #: shell/src/application.rs:217
 msgid "translator-credits"
 msgstr ""
-"translator-credits\n"
+"Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Nicat Xalid <nicat.m@pm.me>"
 
-#: shell/src/application.rs:389
+#: shell/src/application.rs:396
 msgid "The page label of the document to display."
 msgstr "Göstəriləcək sənədin səhifə etiketi."
 
-#: shell/src/application.rs:390
+#: shell/src/application.rs:397
 msgid "PAGE"
 msgstr "SƏHİFƏ"
 
-#: shell/src/application.rs:398
+#: shell/src/application.rs:405
 msgid "The page number of the document to display."
 msgstr "Göstəriləcək sənədin səhifə nömrəsi."
 
-#: shell/src/application.rs:399
+#: shell/src/application.rs:406
 msgid "NUMBER"
 msgstr "NÖMRƏ"
 
-#: shell/src/application.rs:407
+#: shell/src/application.rs:414
 msgid "Named destination to display."
 msgstr "Göstəriləcək adlandırılmış təyinat."
 
-#: shell/src/application.rs:408
+#: shell/src/application.rs:415
 msgid "DEST"
 msgstr "TƏYİNAT"
 
-#: shell/src/application.rs:416
+#: shell/src/application.rs:423
 msgid "Run papers in fullscreen mode."
 msgstr "\"Kağızlar\"ı tam ekran rejimində işə sal."
 
-#: shell/src/application.rs:425
+#: shell/src/application.rs:432
 msgid "Run papers in presentation mode."
 msgstr "\"Kağızlar\"ı təqdimat rejimində işə sal."
 
-#: shell/src/application.rs:434
+#: shell/src/application.rs:441
 msgid "Show the version of the program."
 msgstr "Proqramın versiyasını göstər."
 
-#: shell/src/application.rs:444
+#: shell/src/application.rs:451
 msgid "[FILE…]"
 msgstr "[FAYL…]"
 
@@ -2039,9 +2075,11 @@ msgstr "Təfərrüatlara bax"
 
 #: shell/src/document_view.rs:809
 msgid ""
-"Document contains new or modified annotations and form fields that have been "
-"filled out."
+"Document contains new or modified annotations and form fields that have been"
+" filled out."
 msgstr ""
+"Sənəddə yeni və ya dəyişdirilmiş annotasiyalar və doldurulmuş forma sahələri"
+" var."
 
 #: shell/src/document_view.rs:812
 msgid "Document contains form fields that have been filled out."
@@ -2053,7 +2091,7 @@ msgstr "Sənəddə yeni və ya redaktə olunmuş açıqlamalar var."
 
 #: shell/src/document_view.rs:822
 msgid "If you don’t save a copy, changes will be permanently lost."
-msgstr ""
+msgstr "Nüsxəni saxlamasanız, dəyişikliklər həmişəlik itəcək."
 
 #: shell/src/document_view.rs:823
 msgid "Save Changes to a Copy?"
@@ -2173,8 +2211,7 @@ msgstr[1] "Növbətə gözləyən {} tapşırıq var"
 #, rust-format
 msgid ""
 "Security alert: this document has been prevented from opening the file “{}”"
-msgstr ""
-"Təhlükəsizlik siqnalı: bu sənədin \"{}\" faylını açmasının qarşısı alınıb"
+msgstr "Təhlükəsizlik siqnalı: bu sənədin \"{}\" faylını açmasının qarşısı alınıb"
 
 #: shell/src/document_view/signals.rs:454 shell/src/page_selector.rs:91
 #: shell/src/sidebar_annotations_row.rs:83
@@ -2204,7 +2241,7 @@ msgstr "\"{}\" sənədi kilidlənib və  açmaq üçün şifrə tələb olunur"
 
 #: shell/src/properties_general.rs:50
 msgid "Copy to Clipboard"
-msgstr "Mübadilə buferinə köçür"
+msgstr "Mübadilə buferinə kopyala"
 
 #: shell/src/properties_general.rs:152
 msgid "Open File Location"
